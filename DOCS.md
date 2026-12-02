@@ -20,3 +20,4 @@ Repo-authored docs (written here directly, such as the agents docs) aren't liste
 | Construction OS — Intake Router Spec | [source](https://claude.ai/artifact/Hjz4rG7TwwmsdjpX2UmRJ3) | construction-os/intake-router/spec.md | 53 | 2026-11-19 |
 | Construction OS — Intake Router Build Guide | [source](https://claude.ai/artifact/16CiqWUjxtzLMNw9B7pVM9) | construction-os/intake-router/build-guide.md | 13 | 2026-11-19 |
 | Construction OS — Intake Router Classifier Prompt | [source](https://claude.ai/artifact/5kNPD1Vo9Zi1J3ucKWnZAN) | construction-os/intake-router/classifier-prompt.md | 4 | 2026-11-19 |
+| Construction OS — Intake Router Plan | [source](https://claude.ai/artifact/E24p4oR5KPZ3DDF9QamgTG) | construction-os/intake-router/plan.md | 7 | 2026-12-02 |

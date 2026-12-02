@@ -21,3 +21,10 @@ docs:
     synced: 2026-11-19
     type: plan
     status: current
+  - file: plan.md
+    title: "Construction OS — Intake Router Plan"
+    source: https://claude.ai/artifact/E24p4oR5KPZ3DDF9QamgTG
+    rev: 7
+    synced: 2026-12-02
+    type: plan
+    status: current
