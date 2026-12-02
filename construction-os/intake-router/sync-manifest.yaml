@@ -10,8 +10,8 @@ docs:
   - file: build-guide.md
     title: "Construction OS — Intake Router Build Guide"
     source: https://claude.ai/artifact/16CiqWUjxtzLMNw9B7pVM9
-    rev: 13
-    synced: 2026-11-19
+    rev: 20
+    synced: 2026-12-02
     type: plan
     status: current
   - file: classifier-prompt.md
