@@ -1,5 +1,5 @@
 > **Synced from Claude Docs. Edit there, not here.**
-> Source: [Construction OS — Intake Router Design](https://claude.ai/artifact/Ty2jyWxS6CKBhhiqPyywbF) · doc revision 12 · synced 2026-12-02
+> Source: [Construction OS — Intake Router Design](https://claude.ai/artifact/Ty2jyWxS6CKBhhiqPyywbF) · doc revision 13 · synced 2026-12-02
 
 # Construction OS — Intake Router Design
 
@@ -13,7 +13,15 @@ The spec is the source of truth. The prompt, the hold rules and the labeled set 
 
 ![Architecture: 3 layers, 1 feedback loop](images/architecture.png)
 
-The router runs one item at a time. The offline harness calls that same code on every labeled item, and score.py's findings send you back to fix the spec, the prompt or a label.
+**How the pieces work together**
+
+1. **Spec layer.** The intent spec defines the 14 intents, the pair rules, the hold rules and the labeling instructions. Three things are derived from it: the prompt (what the model is told), the hold rules (what decision code enforces) and the labeled set (the test items and their right answers). Nothing downstream may disagree with the spec.
+2. **Router, on every item.** An inbound item arrives with its record flags, such as whether a matching PO exists. The flags come from a lookup in the firm's records, typed by hand in Pass 0, and are never guessed from the text. The prompt and the item go to the LLM classifier, which returns labels with scores, a lead label and a few flags. Decision code then applies the hold rules to those labels and the record flags and produces the outcome: route to a workflow or hold for a person, with a log entry either way.
+3. **Eval harness, offline.** The runner is a loop over the labeled set. For each item it gives the router's classifier and decision code the item's text and record flags, never its labels, and writes one row to `results.csv`. `score.py` then compares each row to the item's labels and reports where they differ.
+4. **Same code path.** The runner calls the router's own code, not a copy, so a score describes what the real router would do.
+5. **Feedback.** Every disagreement is a wrong prompt, a wrong spec or a wrong label. The spec is fixed first, then the prompt, and the run is repeated.
+
+An example. A subcontractor emails a pay application with an extra-work line, and the record flags say there is no executed Exhibit B. The classifier labels it sub\_pay\_app first and sub\_change\_tm second. Decision code sees a sub\_pay\_app with no executed Exhibit B and holds it for a person. In an eval run, the runner does the same with a labeled item, and `score.py` checks the lead and the label set against what the labeler wrote.
 
 ![Runtime pipeline: 4 steps, 3 outcomes](images/runtime-pipeline.png)
 

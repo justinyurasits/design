@@ -24,7 +24,7 @@ docs:
   - file: design.md
     title: "Construction OS — Intake Router Design"
     source: https://claude.ai/artifact/Ty2jyWxS6CKBhhiqPyywbF
-    rev: 12
+    rev: 13
     synced: 2026-12-02
     type: design
     status: current
