@@ -18,7 +18,7 @@ Repo-authored docs (written here directly, such as the agents docs) aren't liste
 | Construction OS — Document Workbench Plan | [source](https://claude.ai/artifact/XLGhnNkJU17qqeLQThboPP) | construction-os/document-workbench/plan.md | 35 | 2026-11-19 |
 | Construction OS — Document Workbench Build Log | [source](https://claude.ai/artifact/NftJYcF7HYKyDsLxmv2pjp) | construction-os/document-workbench/build-log.md | 27 | 2026-11-19 |
 | Construction OS — Intake Router Spec | [source](https://claude.ai/artifact/Hjz4rG7TwwmsdjpX2UmRJ3) | construction-os/intake-router/spec.md | 53 | 2026-11-19 |
-| Construction OS — Intake Router Build Guide | [source](https://claude.ai/artifact/16CiqWUjxtzLMNw9B7pVM9) | construction-os/intake-router/build-guide.md | 13 | 2026-11-19 |
 | Construction OS — Intake Router Classifier Prompt | [source](https://claude.ai/artifact/5kNPD1Vo9Zi1J3ucKWnZAN) | construction-os/intake-router/classifier-prompt.md | 4 | 2026-11-19 |
 | Construction OS — Intake Router Plan | [source](https://claude.ai/artifact/E24p4oR5KPZ3DDF9QamgTG) | construction-os/intake-router/plan.md | 7 | 2026-12-02 |
-| Construction OS — Intake Router Design | [source](https://claude.ai/artifact/Ty2jyWxS6CKBhhiqPyywbF) | construction-os/intake-router/design.md | 11 | 2026-12-02 |
+| Construction OS — Intake Router Design | [source](https://claude.ai/artifact/Ty2jyWxS6CKBhhiqPyywbF) | construction-os/intake-router/design.md | 12 | 2026-12-02 |
+| Construction OS — Intake Router Brief | [source](https://claude.ai/artifact/HUZGJgbqo4uoN474YWHYDh) | construction-os/intake-router/brief.md | 1 | 2026-12-02 |

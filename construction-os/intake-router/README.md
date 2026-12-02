@@ -9,17 +9,32 @@ Design docs for the Construction OS intake router: an intent classifier and rout
 
 ## Where things stand
 
-Designed. Not built.
+Prototype. The spec, the 350-item labeled set and the classifier prompt are written; the first scored run is next. The plan has the work still ahead.
 
-**Code:** none yet. The labeled set and the code will live in a separate `intake-router` code repo once the build starts.
+**Code:** [construction-os-intake-router](https://github.com/justinyurasits/construction-os-intake-router) holds the code, the labeled set (`data/labeled_set.csv`) and the prompt that runs (`prompts/spec_prompt.md`).
 
 ## The docs
 
 | File | What it is |
 | --- | --- |
-| [build-guide.md](build-guide.md) | What we are building, the architecture, how it fits Construction OS, the classifier prompt design, build order and open decisions. |
+| [brief.md](brief.md) | Who the router is for, the painful moment, what it replaces, and what Pass 0 leaves out. |
 | [spec.md](spec.md) | The source of truth for the 14 intents, the pair rules, the hold rules and the labeled set. Its Handling lines still carry SOP IDs. |
-| [brief.md](brief.md), [design.md](design.md), [plan.md](plan.md) | Drafts. Their content is still in the build guide, until it's split into the standard file set in Claude Docs. |
+| [design.md](design.md) | The architecture, how the router fits Construction OS, how it is measured, the prompt design, and the decision log. |
+| [plan.md](plan.md) | The work still ahead, each milestone with an exit criterion. |
+| [build-log.md](build-log.md) | What happened, in order, and what each finding changed. |
 | [classifier-prompt.md](classifier-prompt.md) | The full prompt the router sends to the model, with a version log. Derived from the spec; change the spec first. |
 
-The diagrams in the build guide are static PNG snapshots in `images/`. Re-export them when the drawing changes.
+## Where things live
+
+Claude Docs are the working copies of the synced files above; edit them there. The files in this folder are the reviewed copies, synced by pull request and never edited by hand. `../../DOCS.md` links each one to its Claude Doc.
+
+The diagrams are static PNG snapshots in `images/`. Re-export them when the drawing changes.
+
+## Before publishing
+
+This repository is public, so anything added here is published.
+
+- Keep material at architecture level: no colleague names, SYSIDs or internal URLs, and no real customer utterances.
+- Nothing from Citizens goes into Pass 0, and no distinctive Citizens workbook names are reused.
+- The spec's Handling lines still carry SOP IDs. Strip them in the Claude Doc and re-sync before the spec is shared outside this repository.
+- The spec is the source of truth. Change the spec, then the prompt, never the reverse.

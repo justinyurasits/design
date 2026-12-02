@@ -1,5 +1,5 @@
 > **Synced from Claude Docs. Edit there, not here.**
-> Source: [Construction OS — Intake Router Design](https://claude.ai/artifact/Ty2jyWxS6CKBhhiqPyywbF) · doc revision 11 · synced 2026-12-02
+> Source: [Construction OS — Intake Router Design](https://claude.ai/artifact/Ty2jyWxS6CKBhhiqPyywbF) · doc revision 12 · synced 2026-12-02
 
 # Construction OS — Intake Router Design
 
@@ -101,4 +101,4 @@ Decisions made so far, newest first. Roll-ups from the code repository add rows;
 - Product capability: the product spec has no capability for the router, only COS-CAP-01. Does it get its own?
 - Models: which to compare, and how the comparison is reported (see Models and the live demo).
 
-Spec-level calls (receipt ingest, complaint log, dispute flag, caption-less photos, routine pool, partial payment) stay open in the Intent Spec and the build guide.
+Spec-level calls stay in the Intent Spec: receipt ingest, the complaint log and the dispute flag are open in its section 8. One rule is not in the spec yet: a photo with no caption has no text to read, so it is held, and that rule needs to go into the spec.
